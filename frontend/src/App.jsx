@@ -58,6 +58,11 @@ export default function App() {
     setMessage("");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
+  function explore(query = "", category = "All") {
+    setSearch(query);
+    setFilter(category);
+    navigate("Explore");
+  }
   async function save(d) {
     try {
       if (new Date(d.expiresAt) <= new Date())
@@ -152,7 +157,7 @@ export default function App() {
         </div>
       )}
       {page === "Home" ? (
-        <Home navigate={navigate} />
+        <Home navigate={navigate} onExplore={explore} />
       ) : page === "Donate" ? (
         <Donate onSubmit={save} />
       ) : page === "Explore" || page === "Track" ? (
@@ -327,9 +332,9 @@ export default function App() {
           {connected
             ? "Connected workspace"
             : "Personal workspace • local data"}{" "}
-          · Photo:{" "}
-          <a href="https://www.lasoupe.org/" target="_blank" rel="noreferrer">
-            La Soupe
+          · Photography:{" "}
+          <a href="https://www.pexels.com/" target="_blank" rel="noreferrer">
+            Pexels
           </a>
         </small>
       </footer>

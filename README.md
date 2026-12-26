@@ -1,5 +1,5 @@
 # FeedForward
-A food-rescue coordination platform connecting donors, NGOs and volunteer collectors. Original emerald-and-yellow theme inspired by community organizations.
+A food-rescue coordination platform connecting donors, NGOs and volunteer collectors. Original warm cream, cocoa and golden-yellow editorial theme, with responsive photography-led design.
 
 ## Architecture
 - `frontend/`: React 19, Vite, Lucide icons, responsive CSS; API client and browser-local workspace when no backend is configured.
@@ -30,4 +30,12 @@ The connected workspace supports registration/login/logout, donor publishing, av
 Set the Vercel project root to `frontend`, Framework Vite, install `npm ci`, build `npm run build`, output `dist`. Without VITE_API_URL the public site is a browser-local workspace with sample listings; it is not a connected multi-user service. To go live with shared data, host the Dockerized Spring Boot service on a persistent Java-compatible host, provision MySQL, set DB and AI environment variables, configure ALLOWED_ORIGINS with the exact frontend URL, then set VITE_API_URL in Vercel and redeploy. HTTPS required in production. Do not publish personal pickup addresses; use business or agreed public pickup locations.
 
 ## Before a production launch
-Add verified organizations and operator moderation, rate limits, account email verification, password-reset and session-expiry cleanup, managed database migrations/backups and monitoring; review local food handling and donation requirements. Maps are external location-search links, not vehicle GPS tracking. The photo is illustrative, sourced from La Soupe (https://www.lasoupe.org/); obtain the appropriate image rights or replace it before commercial/public launch.
+Add verified organizations and operator moderation, rate limits, account email verification, password-reset and session-expiry cleanup, managed database migrations/backups and monitoring; review local food handling and donation requirements. Maps are external location-search links, not vehicle GPS tracking. The photos are illustrative stock photography, not actual donations or FeedForward partners.
+
+## Photography
+Illustrative photos from Pexels:
+- [Community food preparation](https://www.pexels.com/photo/people-preparing-food-rations-in-the-box-6590928/) — cottonbro studio
+- [Volunteers carrying relief goods](https://www.pexels.com/photo/men-volunteers-carrying-boxes-with-relief-goods-6646869/) — RDNE Stock project
+- [Fresh produce](https://www.pexels.com/photo/fresh-assortment-of-vegetables-in-wooden-crate-29850889/)
+- [Fresh baked bread](https://www.pexels.com/photo/freshly-baked-bread-loaves-on-shelves-in-bakery-31024936/) — Viktors Duks
+- [Cooked meal](https://www.pexels.com/photo/a-meal-on-a-plate-9218753/)
